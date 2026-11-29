@@ -1,34 +1,12 @@
 {
   "name": "wibblio64.github.io",
-  "version": "0.1.0",
+  "type": "module",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.4.6",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "use-sound": "^5.0.0"
+    "serve": "bunx @11ty/eleventy --serve",
+    "build": "bunx @11ty/eleventy"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "typescript": "^5"
-  },
-  "packageManager": "bun@1.4.4",
-  "ignoreScripts": [
-    "sharp",
-    "unrs-resolver"
-  ],
-  "trustedDependencies": [
-    "sharp",
-    "unrs-resolver"
-  ]
+    "@11ty/eleventy": "^3.1.8"
+  }
 }
