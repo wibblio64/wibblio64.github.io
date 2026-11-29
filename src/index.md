@@ -10,7 +10,7 @@ I'm **wibblio**, professional air-breather and creator of Jaws.\
 I like to write small programs for the web using my big, fat, juicy brain.\
 That's about it, honestly. Not much else to say, really.
 
-You can find me at these places right down here\
+You can find me at these places right down here.\
 [Github](https://wibblio.itch.io/),
 [itch.io](https://wibblio.itch.io/),
 [Doomworld](https://www.doomworld.com/profile/49986-wibblio/),
